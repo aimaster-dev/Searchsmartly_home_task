@@ -1,0 +1,11 @@
+# Ignore Python virtual environment
+.venv/
+
+# Ignore editor settings
+.vscode/
+
+# Ignore mypy cache
+.mypy_cache/
+
+# Ignore database file
+db.sqlite3
